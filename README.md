@@ -7,12 +7,18 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 ## O que tem no jogo
 
 - **Aventura:** inimigos, molas, armas, superpoderes, níveis de XP, salas secretas e 11 chefes.
+- **Fases bônus:** cipós levam à Floresta Maluca e à Corrida da Música, onde o robô muda de corpo e de poder.
+- **Hoje:** rotina curta com revisão espaçada, uma missão e uma historinha com contas para fazer em família.
 - **Primeiros passos:** 6 máquinas diferentes, para quem está começando do zero.
 - **Curso de robótica:** 10 unidades e 40 aulas. Cada aula tem uma ideia, contas e uma missão.
-- **Laboratório:** a criança puxa os fios com o dedo, monta o programa com blocos e vê o circuito funcionar. O código C++ para Arduino aparece pronto para usar no Tinkercad.
+- **Laboratório:** a criança puxa os fios com o dedo, monta o programa com blocos e vê o circuito funcionar. O código C++ para Arduino aparece pronto para usar no Tinkercad. Antes de ligar, o jogo pergunta o que vai acontecer, e os circuitos podem ser guardados em Meus inventos.
 - **Matemática:** 14 unidades e 140 lições, com exercícios que mudam a cada vez.
 - **Calculadora animada:** o robô e os bugs fazem a conta com blocos ou com saltos na reta. Ela também vira jogo, com combos, XP e chefe.
 - **Mina, loja e criação:** cavar, juntar peças e minérios, melhorar o robô e construir a própria fase.
+
+| Hoje | Floresta Maluca |
+|---|---|
+| ![Rotina do dia com revisão, missão e desafio em família](imagens/hoje.png) | ![Fase bônus com montanhas e o robô em forma de macaco](imagens/floresta.png) |
 
 | Laboratório | Calculadora | Jogo da calculadora | Curso |
 |---|---|---|---|
