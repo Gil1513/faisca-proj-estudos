@@ -12,14 +12,16 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 - **Primeiros passos:** 6 máquinas diferentes, para quem está começando do zero.
 - **Curso de robótica:** 10 unidades e 40 aulas. Cada aula tem uma ideia, contas e uma missão.
 - **Laboratório:** a criança puxa os fios com o dedo, monta o programa com blocos e vê o circuito funcionar. O código C++ para Arduino aparece pronto para usar no Tinkercad. Antes de ligar, o jogo pergunta o que vai acontecer, e os circuitos podem ser guardados em Meus inventos.
+- **Oficina de projetos:** 19 projetos em 64 etapas, do fácil ao difícil: braço mecânico, carros que desviam e seguem linha, casa inteligente, horta, estação do tempo, piano, dado e outros. Cada etapa ensina uma ideia e é conferida pelo simulador.
+- **Bancada livre:** 22 tipos de peça, entre elas joystick, visor, luz RGB, fita de luzes e sensores, com o código C++ gerado na hora.
 - **Matemática:** 14 unidades e 140 lições, com exercícios que mudam a cada vez.
 - **Calculadora com a Turma dos Números:** cada algarismo é um personagem que reage ao toque e entra em uma máquina que mostra a conta com blocos ou com saltos na reta. Ela também vira jogo, com combos, XP e chefe.
 - **Loja:** 6.000 armas e 600 poderes, montados por tipo, poder especial, jeito e nível. O preço é uma conta à vista, e as moedas vêm do jogo e das lições.
 - **Mina, loja e criação:** cavar, juntar peças e minérios, melhorar o robô e construir a própria fase.
 
-| Loja | Hoje | Floresta Maluca |
-|---|---|---|
-| ![Loja com um machado de gelo gigante montado pela criança](imagens/loja.png) | ![Rotina do dia com revisão, missão e desafio em família](imagens/hoje.png) | ![Fase bônus com montanhas e o robô em forma de macaco](imagens/floresta.png) |
+| Oficina | Braço mecânico | Loja | Hoje | Floresta Maluca |
+|---|---|---|---|---|
+| ![Lista de projetos com braço e carros](imagens/oficina.png) | ![Braço levando um cubo para a caixa](imagens/braco.png) | ![Loja com um machado de gelo gigante montado pela criança](imagens/loja.png) | ![Rotina do dia com revisão, missão e desafio em família](imagens/hoje.png) | ![Fase bônus com montanhas e o robô em forma de macaco](imagens/floresta.png) |
 
 | Laboratório | Calculadora | Jogo da calculadora | Curso |
 |---|---|---|---|
