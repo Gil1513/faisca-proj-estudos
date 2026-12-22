@@ -42,7 +42,7 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 
 ## Atualização automática
 
-A pasta `atualizacao` guarda o conteúdo mais novo do jogo. O app procura aqui no máximo a cada 6 horas e troca na próxima vez que abrir.
+A pasta `atualizacao` guarda o conteúdo mais novo do jogo. O app procura aqui toda vez que abre, avisa no alto da tela e troca quando a pessoa toca em Atualizar ou na próxima abertura.
 
 - `atual.txt` diz qual é a versão mais nova e traz a assinatura digital.
 - `faisca-N.zip` é o conteúdo daquela versão.
