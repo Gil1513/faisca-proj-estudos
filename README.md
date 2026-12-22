@@ -12,7 +12,7 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 - **Primeiros passos:** 6 máquinas diferentes, para quem está começando do zero.
 - **Curso de robótica:** 10 unidades e 40 aulas. Cada aula tem uma ideia, contas e uma missão.
 - **Laboratório:** a criança puxa os fios com o dedo, monta o programa com blocos e vê o circuito funcionar. O código C++ para Arduino aparece pronto para usar no Tinkercad. Antes de ligar, o jogo pergunta o que vai acontecer, e os circuitos podem ser guardados em Meus inventos.
-- **Oficina de projetos:** 19 projetos em 64 etapas, do fácil ao difícil: braço mecânico, carros que desviam e seguem linha, casa inteligente, horta, estação do tempo, piano, dado e outros. Cada etapa ensina uma ideia e é conferida pelo simulador.
+- **Oficina de projetos:** 21 projetos em 71 etapas, divididos em 7 fases que se abrem aos poucos: primeiras ordens, repetir e contar, decidir, carro, sensores, braço mecânico e robôs autônomos. Os blocos aparecem conforme são ensinados, e o simulador confere cada etapa.
 - **Bancada livre:** 22 tipos de peça, entre elas joystick, visor, luz RGB, fita de luzes e sensores, com o código C++ gerado na hora.
 - **Matemática:** 14 unidades e 140 lições, com exercícios que mudam a cada vez.
 - **Calculadora com a Turma dos Números:** cada algarismo é um personagem que reage ao toque e entra em uma máquina que mostra a conta com blocos ou com saltos na reta. Ela também vira jogo, com combos, XP e chefe.
