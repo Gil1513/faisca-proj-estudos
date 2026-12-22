@@ -10,12 +10,13 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 - **Primeiros passos:** 6 máquinas diferentes, para quem está começando do zero.
 - **Curso de robótica:** 10 unidades e 40 aulas. Cada aula tem uma ideia, contas e uma missão.
 - **Laboratório:** a criança puxa os fios com o dedo, monta o programa com blocos e vê o circuito funcionar. O código C++ para Arduino aparece pronto para usar no Tinkercad.
-- **Matemática:** 14 unidades e 70 lições, com exercícios que mudam a cada vez.
-- **Mina e criação:** cavar, juntar materiais, melhorar o robô e construir a própria fase.
+- **Matemática:** 14 unidades e 140 lições, com exercícios que mudam a cada vez.
+- **Calculadora animada:** o robô e os bugs fazem a conta com blocos ou com saltos na reta. Ela também vira jogo, com combos, XP e chefe.
+- **Mina, loja e criação:** cavar, juntar peças e minérios, melhorar o robô e construir a própria fase.
 
-| Laboratório | Matemática | Curso |
-|---|---|---|
-| ![Circuito com LED aceso no laboratório](imagens/laboratorio.png) | ![Trilha de lições de matemática](imagens/matematica.png) | ![Lista de unidades do curso](imagens/curso.png) |
+| Laboratório | Calculadora | Jogo da calculadora | Curso |
+|---|---|---|---|
+| ![Circuito com LED aceso no laboratório](imagens/laboratorio.png) | ![O robô e os bugs montando 7 vezes 8 com blocos](imagens/calculadora.png) | ![Um bug chega com uma conta para o robô resolver](imagens/jogo-calculadora.png) | ![Lista de unidades do curso](imagens/curso.png) |
 
 ## O que se aprende
 
