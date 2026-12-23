@@ -6,11 +6,16 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 
 ## O que tem no jogo
 
-- **Aventura:** inimigos, molas, armas, superpoderes, níveis de XP, salas secretas e 11 chefes.
+- **Mapa único:** o botão Continuar leva sempre à próxima etapa: máquina, construção, contas ou chefe.
+- **Aventura:** 3 corações, bandeiras, molas, armas, superpoderes, salas secretas, uma cobra que guarda o túnel e 15 chefes.
+- **Construção dentro das fases:** entre as máquinas há canteiros de obra. A criança programa cada etapa, e a lâmpada, o braço mecânico, o carro e outras 11 máquinas crescem no cenário e ajudam contra o chefe.
+- **Missões do dia e medalhas:** o principal jeito de ganhar moedas.
 - **Fases bônus:** cipós levam à Floresta Maluca e à Corrida da Música, onde o robô muda de corpo e de poder.
 - **Hoje:** rotina curta com revisão espaçada, uma missão e uma historinha com contas para fazer em família.
 - **Primeiros passos:** 6 máquinas diferentes, para quem está começando do zero.
-- **Curso de robótica:** 10 unidades e 40 aulas. Cada aula tem uma ideia, contas e uma missão.
+- **Curso:** 14 unidades e 56 aulas, da primeira luz até escrever C++. Cada aula começa com uma historinha animada, e quem já sabe pode fazer a prova e pular a unidade.
+- **C++ de verdade:** a criança completa, conserta e escreve código, com o erro explicado em português e a linha marcada. O programa roda no simulador do próprio jogo.
+- **Área do adulto:** mostra, só no aparelho, o que a criança domina e onde trava.
 - **Laboratório:** a criança puxa os fios com o dedo, monta o programa com blocos e vê o circuito funcionar. O código C++ para Arduino aparece pronto para usar no Tinkercad. Antes de ligar, o jogo pergunta o que vai acontecer, e os circuitos podem ser guardados em Meus inventos.
 - **Oficina de projetos:** 21 projetos em 71 etapas, divididos em 7 fases que se abrem aos poucos: primeiras ordens, repetir e contar, decidir, carro, sensores, braço mecânico e robôs autônomos. Os blocos aparecem conforme são ensinados, e o simulador confere cada etapa.
 - **Bancada livre:** 22 tipos de peça, entre elas joystick, visor, luz RGB, fita de luzes e sensores, com o código C++ gerado na hora.
@@ -27,6 +32,10 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 |---|---|---|---|
 | ![Circuito com LED aceso no laboratório](imagens/laboratorio.png) | ![Os personagens 5 e 7 no palco, prontos para fazer a conta](imagens/calculadora.png) | ![Um bug chega com uma conta para o robô resolver](imagens/jogo-calculadora.png) | ![Lista de unidades do curso](imagens/curso.png) |
 
+| Mapa | Braço em construção | Historinha | C++ | Missões |
+|---|---|---|---|---|
+| ![Mapa com o botão Continuar e as etapas](imagens/mapa.png) | ![Canteiro de obra com o braço ganhando o ombro](imagens/obra.png) | ![Cena animada sobre repetir ordens](imagens/historinha.png) | ![Editor de C++ com a linha do erro marcada](imagens/cpp.png) | ![Missões do dia com prêmio para pegar](imagens/missoes.png) |
+
 ## O que se aprende
 
 | Unidade | Assunto |
@@ -41,6 +50,10 @@ Jogo de plataforma que ensina **programação, robótica com Arduino e matemáti
 | 8 | Distância |
 | 9 | Robô com rodas |
 | 10 | Projetos finais |
+| 11 | Funções |
+| 12 | Listas |
+| 13 | C++: completar e consertar |
+| 14 | C++: escrever |
 
 ## Como foi feito
 
